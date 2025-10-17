@@ -59,7 +59,9 @@
       "router": {
         "origin": false
       },
-      "eas": {}
+      "eas": {
+        "projectId": "cdf19b9a-044a-4f7a-8ce7-c024c8b906c9"
+      }
     },
     "owner": "jd-hilo",
     "android": {
